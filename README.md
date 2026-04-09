@@ -1,4 +1,4 @@
 # git-demo
-this is my first repository.
+This is my first repository.
 <br>
-Author Priyanjay Rai
+Author-Priyanjay Rai
